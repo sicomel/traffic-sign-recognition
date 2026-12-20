@@ -1,11 +1,7 @@
-tensorflow==2.15.0
+streamlit==1.32.0
+tensorflow-cpu==2.15.0
 numpy==1.26.4
-pandas==2.2.3
-matplotlib
-scikit-learn
 pillow
-opencv-python==4.10.0.84
-streamlit
-streamlit-webrtc
-av
+opencv-python-headless
+h5py==3.7.0
 pyarrow<26
