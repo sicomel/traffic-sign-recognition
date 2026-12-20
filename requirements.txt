@@ -1,0 +1,8 @@
+tensorflow-cpu==2.15.0
+numpy==1.26.4
+pillow
+opencv-python-headless
+streamlit
+streamlit-webrtc
+av
+pyarrow<26
