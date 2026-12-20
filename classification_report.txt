@@ -1,0 +1,19 @@
+Test accuracy: 95.07%
+Test loss    : 0.1521
+
+              precision    recall  f1-score   support
+
+   class_003       0.94      0.92      0.93        49
+   class_005       0.86      0.79      0.82        38
+   class_007       0.76      0.81      0.78        31
+   class_011       0.97      1.00      0.99        38
+   class_016       0.94      1.00      0.97        34
+   class_026       0.95      1.00      0.97        39
+   class_028       0.99      0.97      0.98        78
+   class_035       1.00      1.00      1.00        31
+   class_054       1.00      0.99      0.99        75
+   class_055       1.00      0.97      0.98        33
+
+    accuracy                           0.95       446
+   macro avg       0.94      0.94      0.94       446
+weighted avg       0.95      0.95      0.95       446
