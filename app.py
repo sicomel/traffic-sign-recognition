@@ -35,8 +35,8 @@ from tensorflow.keras.preprocessing.image import img_to_array
 
 # ---- Config ----
 MODEL_PATH = "traffic_sign_mobilenetv2.h5"
-LABEL_MAP_PATH = "dataset/label_map.json"
-CLASS_NAMES_CN_PATH = "dataset/class_names_cn.json"
+LABEL_MAP_PATH = "label_map.json"
+CLASS_NAMES_CN_PATH = "class_names_cn.json"
 IMG_SIZE = (64, 64)
 
 # WebRTC ICE servers (STUN) for browser <-> server connection
