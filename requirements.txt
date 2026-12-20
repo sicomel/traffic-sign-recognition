@@ -1,8 +1,7 @@
+streamlit==1.32.0
 tensorflow-cpu==2.15.0
 numpy==1.26.4
 pillow
 opencv-python-headless
-streamlit
-streamlit-webrtc
-av
+h5py==3.7.0
 pyarrow<26
